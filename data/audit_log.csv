@@ -1,0 +1,12 @@
+alert_id,time,event,detail
+Q001,2026-12-02 02:30:00,notified (simulated),urgent_review
+Q001,2026-12-02 02:35:00,acknowledged,Checked on the patient
+Q002,2026-12-02 17:00:00,notified (simulated),review_high
+Q002,2026-12-02 17:15:00,reminder sent (simulated),no acknowledgement yet
+Q002,2026-12-02 17:20:00,acknowledged,Will re-check in 15 minutes
+Q003,2026-12-03 15:45:00,notified (simulated),review_high
+Q003,2026-12-03 16:00:00,reminder sent (simulated),no acknowledgement yet
+Q003,2026-12-03 16:15:00,escalated to backup contact (simulated),still not acknowledged
+Q004,2026-12-03 21:00:00,notified (simulated),data_unavailable
+Q004,2026-12-03 21:10:00,acknowledged,Following the agreed care plan
+
