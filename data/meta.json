@@ -1,0 +1,27 @@
+{
+  "patient_id": "SIM-001",
+  "caregiver_id": "CG-001",
+  "snack_time": "2026-12-02T16:30:00",
+  "thresholds": {
+    "low_urgent": 54,
+    "low": 70,
+    "high": 180,
+    "high_urgent": 250,
+    "meal_window_min": 180
+  },
+  "consent": {
+    "monitored_signals": [
+      "glucose readings",
+      "meal log",
+      "missing-data status"
+    ],
+    "visible_to": [
+      "caregiver"
+    ],
+    "purpose": "Early review prompts for the caregiver (not a diagnosis)",
+    "given_by": "SIM-001 (mock)",
+    "given_at": "2026-12-01T00:00:00",
+    "given": true
+  }
+}
+
