@@ -1,0 +1,6 @@
+created_at,end,kind,severity,reason,alert_id,status,acknowledged_at,next_step,reminder_at,escalated_at,minutes_to_ack
+2026-12-02 02:30:00,2026-12-02 03:15:00,urgent_review,3,Glucose 51 is below 54 (urgent low limit),Q001,acknowledged,2026-12-02 02:35:00,Checked on the patient,,,5.0
+2026-12-02 17:00:00,2026-12-02 18:15:00,review_high,1,"Glucose 200 is above 180, 4.5 h after the last logged meal. Was another meal eaten?",Q002,acknowledged (late),2026-12-02 17:20:00,Will re-check in 15 minutes,2026-12-02 17:15:00,,20.0
+2026-12-03 15:45:00,2026-12-03 16:30:00,review_high,1,"Glucose 219 is above 180, 3.2 h after the last logged meal. Was another meal eaten?",Q003,escalated (simulated),,,2026-12-03 16:00:00,2026-12-03 16:15:00,
+2026-12-03 21:00:00,2026-12-03 22:45:00,data_unavailable,0,No valid readings - we can't assess glucose right now,Q004,acknowledged,2026-12-03 21:10:00,Following the agreed care plan,,,10.0
+
