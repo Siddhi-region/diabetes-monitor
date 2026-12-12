@@ -1,0 +1,291 @@
+timestamp,day,glucose_clean,dq_status,event_label,rule_state,rule_reason,roll_state,roll_reason,alert_kind,ml_alert,ml_score
+2026-12-01 00:00:00,1,117.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-01 00:15:00,1,115.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-01 00:30:00,1,118.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-01 00:45:00,1,122.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-01 01:00:00,1,116.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-01 01:15:00,1,116.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-01 01:30:00,1,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11758746367943168
+2026-12-01 01:45:00,1,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19910891332414987
+2026-12-01 02:00:00,1,116.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16881592432327813
+2026-12-01 02:15:00,1,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19634946761178695
+2026-12-01 02:30:00,1,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19831698221601662
+2026-12-01 02:45:00,1,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1885461763162632
+2026-12-01 03:00:00,1,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18977202129800536
+2026-12-01 03:15:00,1,112.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.12846276177170762
+2026-12-01 03:30:00,1,113.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.13734478618091883
+2026-12-01 03:45:00,1,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18215606759529795
+2026-12-01 04:00:00,1,116.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19260070508100569
+2026-12-01 04:15:00,1,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1821255236118945
+2026-12-01 04:30:00,1,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.2066601278118707
+2026-12-01 04:45:00,1,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15924620049795218
+2026-12-01 05:00:00,1,127.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09162075131972736
+2026-12-01 05:15:00,1,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18274403151349766
+2026-12-01 05:30:00,1,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1626108408503555
+2026-12-01 05:45:00,1,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.161129046762443
+2026-12-01 06:00:00,1,119.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17789636236980466
+2026-12-01 06:15:00,1,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17397972037004295
+2026-12-01 06:30:00,1,116.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18790605429683188
+2026-12-01 06:45:00,1,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1908671460894229
+2026-12-01 07:00:00,1,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.20632118766496982
+2026-12-01 07:15:00,1,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.2008314479416196
+2026-12-01 07:30:00,1,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.2076446598662493
+2026-12-01 07:45:00,1,128.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11644277273249348
+2026-12-01 08:00:00,1,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1021413239953356
+2026-12-01 08:15:00,1,148.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.04764699353463231
+2026-12-01 08:30:00,1,172.0,ok,normal,normal,Within the expected range,expected_meal_rise,Rapid rise within the window after a logged meal,,False,0.03339595065583967
+2026-12-01 08:45:00,1,173.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.10659442790644846
+2026-12-01 09:00:00,1,180.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.11018202569314739
+2026-12-01 09:15:00,1,169.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.14952956691357017
+2026-12-01 09:30:00,1,168.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.14696780537137955
+2026-12-01 09:45:00,1,169.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15165468050640307
+2026-12-01 10:00:00,1,165.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15984905137645566
+2026-12-01 10:15:00,1,157.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17766979303122138
+2026-12-01 10:30:00,1,150.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1742765843412632
+2026-12-01 10:45:00,1,145.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18125879228097236
+2026-12-01 11:00:00,1,135.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1656551095756722
+2026-12-01 11:15:00,1,134.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16190829206909552
+2026-12-01 11:30:00,1,131.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16679501202715308
+2026-12-01 11:45:00,1,134.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1764065038327633
+2026-12-01 12:00:00,1,128.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19884281435390072
+2026-12-01 12:15:00,1,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.13190811803528174
+2026-12-01 12:30:00,1,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11894088547483761
+2026-12-01 12:45:00,1,166.0,ok,normal,normal,Within the expected range,expected_meal_rise,Rapid rise within the window after a logged meal,,False,0.05381384147033452
+2026-12-01 13:00:00,1,191.0,ok,normal,expected_meal_rise,"Glucose 191 is above 180, within 180 min of a logged meal",expected_meal_rise,Rapid rise within the window after a logged meal,,True,-0.012242249698333874
+2026-12-01 13:15:00,1,207.0,ok,normal,expected_meal_rise,"Glucose 207 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.0015133611524417168
+2026-12-01 13:30:00,1,211.0,ok,normal,expected_meal_rise,"Glucose 211 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,True,-0.005365553176838844
+2026-12-01 13:45:00,1,207.0,ok,normal,expected_meal_rise,"Glucose 207 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.017186174119265485
+2026-12-01 14:00:00,1,193.0,ok,normal,expected_meal_rise,"Glucose 193 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.026091640629635537
+2026-12-01 14:15:00,1,186.0,ok,normal,expected_meal_rise,"Glucose 186 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.031200619181943834
+2026-12-01 14:30:00,1,181.0,ok,normal,expected_meal_rise,"Glucose 181 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.06792279684021751
+2026-12-01 14:45:00,1,174.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.08582780311331673
+2026-12-01 15:00:00,1,160.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.08947330681957011
+2026-12-01 15:15:00,1,154.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09654394515483755
+2026-12-01 15:30:00,1,143.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.12518747134542563
+2026-12-01 15:45:00,1,136.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09756654453402758
+2026-12-01 16:00:00,1,139.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.12452070701732687
+2026-12-01 16:15:00,1,137.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.10929335793551209
+2026-12-01 16:30:00,1,127.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11759802485905552
+2026-12-01 16:45:00,1,128.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14976018906912258
+2026-12-01 17:00:00,1,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15978748894190564
+2026-12-01 17:15:00,1,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14407599681733285
+2026-12-01 17:30:00,1,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15813070006058383
+2026-12-01 17:45:00,1,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.13302503190342962
+2026-12-01 18:00:00,1,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15149643287151282
+2026-12-01 18:15:00,1,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15044385447288566
+2026-12-01 18:30:00,1,103.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.035549404855573785
+2026-12-01 18:45:00,1,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1427013314710272
+2026-12-01 19:00:00,1,112.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.08191530665829805
+2026-12-01 19:15:00,1,110.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11119858201540778
+2026-12-01 19:30:00,1,112.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.08161855716988531
+2026-12-01 19:45:00,1,135.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.054638375923846016
+2026-12-01 20:00:00,1,159.0,ok,normal,normal,Within the expected range,expected_meal_rise,Rapid rise within the window after a logged meal,,False,0.04916682121282889
+2026-12-01 20:15:00,1,170.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.09414661048610096
+2026-12-01 20:30:00,1,177.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.10245668418428155
+2026-12-01 20:45:00,1,167.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.14397086373232537
+2026-12-01 21:00:00,1,163.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.13465169631502594
+2026-12-01 21:15:00,1,159.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1573383001695262
+2026-12-01 21:30:00,1,159.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14948006029689348
+2026-12-01 21:45:00,1,152.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17184151968841976
+2026-12-01 22:00:00,1,144.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17804698946559588
+2026-12-01 22:15:00,1,143.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1878238513815918
+2026-12-01 22:30:00,1,137.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19185018642719498
+2026-12-01 22:45:00,1,138.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1771995013253937
+2026-12-01 23:00:00,1,128.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1670497886938117
+2026-12-01 23:15:00,1,127.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18613923059001747
+2026-12-01 23:30:00,1,125.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.19550487727172755
+2026-12-01 23:45:00,1,119.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17652149588161153
+2026-12-02 00:00:00,2,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17373751906451684
+2026-12-02 00:15:00,2,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14198907700904662
+2026-12-02 00:30:00,2,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16546569146026846
+2026-12-02 00:45:00,2,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16337737002784053
+2026-12-02 01:00:00,2,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14071723299805255
+2026-12-02 01:15:00,2,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15463570429087375
+2026-12-02 01:30:00,2,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1492112909468598
+2026-12-02 01:45:00,2,116.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14735154207142132
+2026-12-02 02:00:00,2,119.0,ok,low_event,normal,Within the expected range,normal,In line with recent readings,,False,0.16882635354676
+2026-12-02 02:15:00,2,104.0,ok,low_event,normal,Within the expected range,normal,In line with recent readings,,False,0.046067463898356364
+2026-12-02 02:30:00,2,92.0,ok,low_event,normal,Within the expected range,rapid_fall,"Glucose is falling fast (-27 mg/dL in 30 min), currently 92",rapid_fall,False,0.008979850743925377
+2026-12-02 02:45:00,2,68.0,ok,low_event,review_low,Glucose 68 is below 70 (low limit),rapid_fall,"Glucose is falling fast (-36 mg/dL in 30 min), currently 68",review_low,True,-0.02488742297119928
+2026-12-02 03:00:00,2,51.0,ok,low_event,urgent_review,Glucose 51 is below 54 (urgent low limit),rapid_fall,"Glucose is falling fast (-41 mg/dL in 30 min), currently 51",urgent_review,True,-0.025281292126611676
+2026-12-02 03:15:00,2,67.0,ok,low_event,review_low,Glucose 67 is below 70 (low limit),normal,In line with recent readings,review_low,True,-0.001328566260159092
+2026-12-02 03:30:00,2,77.0,ok,low_event,normal,Within the expected range,normal,In line with recent readings,,True,-0.024798319205116104
+2026-12-02 03:45:00,2,103.0,ok,low_event,normal,Within the expected range,normal,In line with recent readings,,True,-0.01762895227714667
+2026-12-02 04:00:00,2,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.018057944303493834
+2026-12-02 04:15:00,2,130.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.02427961903956699
+2026-12-02 04:30:00,2,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09385393740315606
+2026-12-02 04:45:00,2,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.0715716574894687
+2026-12-02 05:00:00,2,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09461112857058107
+2026-12-02 05:15:00,2,116.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.08224053645692175
+2026-12-02 05:30:00,2,126.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.06227000320662579
+2026-12-02 05:45:00,2,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.0669799620695426
+2026-12-02 06:00:00,2,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1009292208064172
+2026-12-02 06:15:00,2,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11038459228193764
+2026-12-02 06:30:00,2,127.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.10939114077421386
+2026-12-02 06:45:00,2,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14102564001575518
+2026-12-02 07:00:00,2,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15481194077696986
+2026-12-02 07:15:00,2,129.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09468180403695747
+2026-12-02 07:30:00,2,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14777596897626316
+2026-12-02 07:45:00,2,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.12917379393556327
+2026-12-02 08:00:00,2,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09870909833631558
+2026-12-02 08:15:00,2,150.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.04297531005913735
+2026-12-02 08:30:00,2,163.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.057876243676529326
+2026-12-02 08:45:00,2,178.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.08812908593444446
+2026-12-02 09:00:00,2,175.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.11868989732471863
+2026-12-02 09:15:00,2,179.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.12478753436553353
+2026-12-02 09:30:00,2,170.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.14930674211116585
+2026-12-02 09:45:00,2,175.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.13877635837314983
+2026-12-02 10:00:00,2,159.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16795937292661062
+2026-12-02 10:15:00,2,155.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14181444420712402
+2026-12-02 10:30:00,2,154.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1778018164575318
+2026-12-02 10:45:00,2,141.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17697754951372113
+2026-12-02 11:00:00,2,141.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18117212975663827
+2026-12-02 11:15:00,2,142.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15802181132461374
+2026-12-02 11:30:00,2,126.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14272608950466475
+2026-12-02 11:45:00,2,130.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18993037109758565
+2026-12-02 12:00:00,2,128.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16756077983458972
+2026-12-02 12:15:00,2,128.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18621734305216542
+2026-12-02 12:30:00,2,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.09889913141356244
+2026-12-02 12:45:00,2,163.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.07242240164396596
+2026-12-02 13:00:00,2,196.0,ok,normal,expected_meal_rise,"Glucose 196 is above 180, within 180 min of a logged meal",expected_meal_rise,Rapid rise within the window after a logged meal,,True,-0.022668470716747602
+2026-12-02 13:15:00,2,205.0,ok,normal,expected_meal_rise,"Glucose 205 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.010879008520868205
+2026-12-02 13:30:00,2,208.0,ok,normal,expected_meal_rise,"Glucose 208 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.030603006361513363
+2026-12-02 13:45:00,2,205.0,ok,normal,expected_meal_rise,"Glucose 205 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.03334559531797643
+2026-12-02 14:00:00,2,193.0,ok,normal,expected_meal_rise,"Glucose 193 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.04355497837040567
+2026-12-02 14:15:00,2,189.0,ok,normal,expected_meal_rise,"Glucose 189 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.04458887605969941
+2026-12-02 14:30:00,2,181.0,ok,normal,expected_meal_rise,"Glucose 181 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.0604975571546047
+2026-12-02 14:45:00,2,167.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.06888111725144608
+2026-12-02 15:00:00,2,169.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11760806234216709
+2026-12-02 15:15:00,2,156.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1284914451523061
+2026-12-02 15:30:00,2,142.0,ok,normal,normal,Within the expected range,rapid_fall,"Glucose is falling fast (-27 mg/dL in 30 min), currently 142",,False,0.09688370479409925
+2026-12-02 15:45:00,2,144.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1357797408647463
+2026-12-02 16:00:00,2,132.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11616811748128464
+2026-12-02 16:15:00,2,135.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14089465369324933
+2026-12-02 16:30:00,2,132.0,ok,unlogged_rise,normal,Within the expected range,normal,In line with recent readings,,False,0.12224871835062995
+2026-12-02 16:45:00,2,169.0,ok,unlogged_rise,normal,Within the expected range,normal,In line with recent readings,,False,0.04838189153899508
+2026-12-02 17:00:00,2,200.0,ok,unlogged_rise,review_high,"Glucose 200 is above 180, 4.5 h after the last logged meal. Was another meal eaten?",rapid_rise_unlogged,Glucose is rising fast (+68 mg/dL in 30 min) and no recent meal is logged. Was a meal eaten?,review_high,True,-0.02196913633846198
+2026-12-02 17:15:00,2,208.0,ok,unlogged_rise,review_high,"Glucose 208 is above 180, 4.8 h after the last logged meal. Was another meal eaten?",above_baseline,Glucose 208 is 46 mg/dL above this patient's recent level,review_high,False,0.00671013003657428
+2026-12-02 17:30:00,2,210.0,ok,unlogged_rise,review_high,"Glucose 210 is above 180, 5.0 h after the last logged meal. Was another meal eaten?",above_baseline,Glucose 210 is 48 mg/dL above this patient's recent level,review_high,False,0.020001733066007166
+2026-12-02 17:45:00,2,211.0,ok,unlogged_rise,review_high,"Glucose 211 is above 180, 5.2 h after the last logged meal. Was another meal eaten?",above_baseline,Glucose 211 is 50 mg/dL above this patient's recent level,review_high,False,0.01272943922822034
+2026-12-02 18:00:00,2,195.0,ok,unlogged_rise,review_high,"Glucose 195 is above 180, 5.5 h after the last logged meal. Was another meal eaten?",normal,In line with recent readings,review_high,False,0.03258720245524371
+2026-12-02 18:15:00,2,185.0,ok,unlogged_rise,review_high,"Glucose 185 is above 180, 5.8 h after the last logged meal. Was another meal eaten?",normal,In line with recent readings,review_high,False,0.015858126636037473
+2026-12-02 18:30:00,2,175.0,ok,unlogged_rise,normal,Within the expected range,normal,In line with recent readings,,False,0.025903745452006022
+2026-12-02 18:45:00,2,167.0,ok,unlogged_rise,normal,Within the expected range,normal,In line with recent readings,,False,0.04192833533596296
+2026-12-02 19:00:00,2,162.0,ok,unlogged_rise,normal,Within the expected range,normal,In line with recent readings,,False,0.058112223901798266
+2026-12-02 19:15:00,2,156.0,ok,unlogged_rise,normal,Within the expected range,normal,In line with recent readings,,False,0.07530121786914412
+2026-12-02 19:30:00,2,149.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11029803242866731
+2026-12-02 19:45:00,2,177.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.07330426391901879
+2026-12-02 20:00:00,2,186.0,ok,normal,expected_meal_rise,"Glucose 186 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.03932006520711229
+2026-12-02 20:15:00,2,196.0,ok,normal,expected_meal_rise,"Glucose 196 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.06210825572246659
+2026-12-02 20:30:00,2,188.0,ok,normal,expected_meal_rise,"Glucose 188 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.10232886830274968
+2026-12-02 20:45:00,2,195.0,ok,normal,expected_meal_rise,"Glucose 195 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.08900948208648762
+2026-12-02 21:00:00,2,180.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11919708867845413
+2026-12-02 21:15:00,2,168.0,ok,normal,normal,Within the expected range,rapid_fall,"Glucose is falling fast (-27 mg/dL in 30 min), currently 168",,False,0.11251861412396147
+2026-12-02 21:30:00,2,160.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.12474358042632505
+2026-12-02 21:45:00,2,160.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1601339035936803
+2026-12-02 22:00:00,2,150.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17341907716017813
+2026-12-02 22:15:00,2,148.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1704473889100357
+2026-12-02 22:30:00,2,143.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17720258133094702
+2026-12-02 22:45:00,2,137.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16278416208666707
+2026-12-02 23:00:00,2,130.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15221651648028878
+2026-12-02 23:15:00,2,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1385729357471011
+2026-12-02 23:30:00,2,126.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17144631738909288
+2026-12-02 23:45:00,2,129.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1410988661753389
+2026-12-03 00:00:00,3,125.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17402971500014197
+2026-12-03 00:15:00,3,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16295510505065058
+2026-12-03 00:30:00,3,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1706656309259848
+2026-12-03 00:45:00,3,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1400926684614161
+2026-12-03 01:00:00,3,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.156778401516387
+2026-12-03 01:15:00,3,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15208383800230102
+2026-12-03 01:30:00,3,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14217408239970575
+2026-12-03 01:45:00,3,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.13731979029593055
+2026-12-03 02:00:00,3,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16349207026605223
+2026-12-03 02:15:00,3,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14428850233051077
+2026-12-03 02:30:00,3,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1575790160129772
+2026-12-03 02:45:00,3,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16334154203503876
+2026-12-03 03:00:00,3,115.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.12619752768917836
+2026-12-03 03:15:00,3,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15876889285140783
+2026-12-03 03:30:00,3,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.17158119316036047
+2026-12-03 03:45:00,3,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.181923859716494
+2026-12-03 04:00:00,3,122.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1870411480061236
+2026-12-03 04:15:00,3,136.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.06767600104206051
+2026-12-03 04:30:00,3,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15884598761537244
+2026-12-03 04:45:00,3,125.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.11470038000663563
+2026-12-03 05:00:00,3,125.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.14781121496925176
+2026-12-03 05:15:00,3,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15670476100999692
+2026-12-03 05:30:00,3,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.160157519597453
+2026-12-03 05:45:00,3,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15604392893670577
+2026-12-03 06:00:00,3,,implausible,sensor_error,data_issue,Reading looks like a sensor error and was not used,implausible,Data issue - not assessed,,False,
+2026-12-03 06:15:00,3,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1639319093138687
+2026-12-03 06:30:00,3,119.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-03 06:45:00,3,121.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1747913730801629
+2026-12-03 07:00:00,3,130.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.0950902807335251
+2026-12-03 07:15:00,3,113.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1033955345019123
+2026-12-03 07:30:00,3,123.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1419469220234364
+2026-12-03 07:45:00,3,114.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.13397840755951163
+2026-12-03 08:00:00,3,118.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.10329626313729112
+2026-12-03 08:15:00,3,156.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.02938940873175011
+2026-12-03 08:30:00,3,169.0,ok,normal,normal,Within the expected range,expected_meal_rise,Rapid rise within the window after a logged meal,,False,0.04985941467687194
+2026-12-03 08:45:00,3,173.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.11283860716152916
+2026-12-03 09:00:00,3,176.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.11721644316530472
+2026-12-03 09:15:00,3,180.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.11129854423786956
+2026-12-03 09:30:00,3,171.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.13905660829081534
+2026-12-03 09:45:00,3,169.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15087078361963624
+2026-12-03 10:00:00,3,162.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16529626400522307
+2026-12-03 10:15:00,3,,implausible,sensor_error,data_issue,Reading looks like a sensor error and was not used,implausible,Data issue - not assessed,,False,
+2026-12-03 10:30:00,3,159.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16855456954102316
+2026-12-03 10:45:00,3,148.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-03 11:00:00,3,132.0,ok,normal,normal,Within the expected range,rapid_fall,"Glucose is falling fast (-27 mg/dL in 30 min), currently 132",,False,0.12255333426494847
+2026-12-03 11:15:00,3,138.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.16871843435883727
+2026-12-03 11:30:00,3,130.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.15801472929824134
+2026-12-03 11:45:00,3,133.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.18570635515838496
+2026-12-03 12:00:00,3,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.156048125836313
+2026-12-03 12:15:00,3,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1759531833917906
+2026-12-03 12:30:00,3,124.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.1117948460312671
+2026-12-03 12:45:00,3,171.0,ok,normal,normal,Within the expected range,expected_meal_rise,Rapid rise within the window after a logged meal,,False,0.05304932821743347
+2026-12-03 13:00:00,3,189.0,ok,normal,expected_meal_rise,"Glucose 189 is above 180, within 180 min of a logged meal",expected_meal_rise,Rapid rise within the window after a logged meal,,True,-0.0037361629982912703
+2026-12-03 13:15:00,3,203.0,ok,normal,expected_meal_rise,"Glucose 203 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.021432830724766427
+2026-12-03 13:30:00,3,205.0,ok,high_not_recovering,expected_meal_rise,"Glucose 205 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.03533252138063592
+2026-12-03 13:45:00,3,209.0,ok,high_not_recovering,expected_meal_rise,"Glucose 209 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.011615307924239926
+2026-12-03 14:00:00,3,221.0,ok,high_not_recovering,expected_meal_rise,"Glucose 221 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,True,-0.03267054047714402
+2026-12-03 14:15:00,3,216.0,ok,high_not_recovering,expected_meal_rise,"Glucose 216 is above 180, within 180 min of a logged meal",expected_meal_rise,"Above recent baseline, within the window after a logged meal",,True,-0.023518478498605777
+2026-12-03 14:30:00,3,209.0,ok,high_not_recovering,expected_meal_rise,"Glucose 209 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.023550148690561046
+2026-12-03 14:45:00,3,219.0,ok,high_not_recovering,expected_meal_rise,"Glucose 219 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.0029012095612421795
+2026-12-03 15:00:00,3,224.0,ok,high_not_recovering,expected_meal_rise,"Glucose 224 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,True,-0.011933147299958868
+2026-12-03 15:15:00,3,221.0,ok,high_not_recovering,expected_meal_rise,"Glucose 221 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.01201886554907483
+2026-12-03 15:30:00,3,212.0,ok,high_not_recovering,expected_meal_rise,"Glucose 212 is above 180, within 180 min of a logged meal",normal,In line with recent readings,,False,0.0637869624302454
+2026-12-03 15:45:00,3,219.0,ok,high_not_recovering,review_high,"Glucose 219 is above 180, 3.2 h after the last logged meal. Was another meal eaten?",normal,In line with recent readings,review_high,False,0.06295793153676654
+2026-12-03 16:00:00,3,212.0,ok,high_not_recovering,review_high,"Glucose 212 is above 180, 3.5 h after the last logged meal. Was another meal eaten?",normal,In line with recent readings,review_high,False,0.05552614441580139
+2026-12-03 16:15:00,3,191.0,ok,high_not_recovering,review_high,"Glucose 191 is above 180, 3.8 h after the last logged meal. Was another meal eaten?",rapid_fall,"Glucose is falling fast (-28 mg/dL in 30 min), currently 191",review_high,False,0.038075668254830886
+2026-12-03 16:30:00,3,183.0,ok,high_not_recovering,review_high,"Glucose 183 is above 180, 4.0 h after the last logged meal. Was another meal eaten?",rapid_fall,"Glucose is falling fast (-29 mg/dL in 30 min), currently 183",review_high,False,0.04267995354193588
+2026-12-03 16:45:00,3,172.0,ok,high_not_recovering,normal,Within the expected range,normal,In line with recent readings,,False,0.04449241830130557
+2026-12-03 17:00:00,3,153.0,ok,high_not_recovering,normal,Within the expected range,rapid_fall,"Glucose is falling fast (-30 mg/dL in 30 min), currently 153",,False,0.05555600099740754
+2026-12-03 17:15:00,3,146.0,ok,high_not_recovering,normal,Within the expected range,normal,In line with recent readings,,False,0.05123776667656088
+2026-12-03 17:30:00,3,122.0,ok,high_not_recovering,normal,Within the expected range,rapid_fall,"Glucose is falling fast (-31 mg/dL in 30 min), currently 122",,False,0.03365439608387988
+2026-12-03 17:45:00,3,121.0,ok,high_not_recovering,normal,Within the expected range,normal,In line with recent readings,,False,0.004518033843162295
+2026-12-03 18:00:00,3,114.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.002782131715706626
+2026-12-03 18:15:00,3,109.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,True,-0.01983037588269143
+2026-12-03 18:30:00,3,120.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,True,-0.005258515137755326
+2026-12-03 18:45:00,3,106.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,True,-0.01729339758486259
+2026-12-03 19:00:00,3,109.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.01474264267242209
+2026-12-03 19:15:00,3,112.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.033867107327132606
+2026-12-03 19:30:00,3,117.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.06696394039019504
+2026-12-03 19:45:00,3,137.0,ok,normal,normal,Within the expected range,normal,In line with recent readings,,False,0.06851288797163102
+2026-12-03 20:00:00,3,164.0,ok,normal,normal,Within the expected range,expected_meal_rise,Rapid rise within the window after a logged meal,,False,0.06706181431053648
+2026-12-03 20:15:00,3,169.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.10274879739149334
+2026-12-03 20:30:00,3,167.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.1302513428944042
+2026-12-03 20:45:00,3,171.0,ok,normal,normal,Within the expected range,expected_meal_rise,"Above recent baseline, within the window after a logged meal",,False,0.13134607907410123
+2026-12-03 21:00:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 21:15:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 21:30:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 21:45:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 22:00:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 22:15:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 22:30:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 22:45:00,3,,data_unavailable,missing_data,data_unavailable,No valid readings for 45+ minutes,data_unavailable,Data issue - not assessed,data_unavailable,False,
+2026-12-03 23:00:00,3,139.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-03 23:15:00,3,120.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-03 23:30:00,3,126.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+2026-12-03 23:45:00,3,127.0,ok,normal,normal,Within the expected range,no_baseline,Not enough clean history yet,,False,
+
+
